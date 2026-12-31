@@ -1,5 +1,5 @@
 module github.com/sibiraj-s/unique-names-generator
 
-go 1.23.2
+go 1.25.0
 
-require golang.org/x/text v0.21.0
+require golang.org/x/text v0.39.0
